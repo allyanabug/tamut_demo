@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-22T11:18:01 CST" name="TAMUT_Full_E2E_Suite" finished-at="2025-11-22T11:19:00 CST" duration-ms="58952">
+    <groups>
+    </groups>
+    <test started-at="2025-11-22T11:18:01 CST" name="All_Test_Cases" finished-at="2025-11-22T11:19:00 CST" duration-ms="58952">
+      <class name="devops_lab.tamut_demo.TestAcademicsNav">
+        <test-method is-config="true" signature="setupClass()[pri:0, instance:devops_lab.tamut_demo.TestAcademicsNav@6379eb]" started-at="2025-11-22T11:18:24 CST" name="setupClass" finished-at="2025-11-22T11:18:24 CST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupClass -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:devops_lab.tamut_demo.TestAcademicsNav@6379eb]" started-at="2025-11-22T11:18:24 CST" name="setup" finished-at="2025-11-22T11:18:40 CST" duration-ms="16819" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testAcademicsToCompSci()[pri:0, instance:devops_lab.tamut_demo.TestAcademicsNav@6379eb]" started-at="2025-11-22T11:18:40 CST" name="testAcademicsToCompSci" finished-at="2025-11-22T11:18:49 CST" duration-ms="8459" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAcademicsToCompSci -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:devops_lab.tamut_demo.TestAcademicsNav@6379eb]" started-at="2025-11-22T11:18:49 CST" name="tearDown" finished-at="2025-11-22T11:18:49 CST" duration-ms="139" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:devops_lab.tamut_demo.TestAcademicsNav@6379eb]" started-at="2025-11-22T11:18:49 CST" name="tearDownClass" finished-at="2025-11-22T11:18:49 CST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- devops_lab.tamut_demo.TestAcademicsNav -->
+      <class name="devops_lab.tamut_demo.TestWomenSearch">
+        <test-method is-config="true" signature="setupClass()[pri:0, instance:devops_lab.tamut_demo.TestWomenSearch@294425a7]" started-at="2025-11-22T11:18:49 CST" name="setupClass" finished-at="2025-11-22T11:18:49 CST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupClass -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:devops_lab.tamut_demo.TestWomenSearch@294425a7]" started-at="2025-11-22T11:18:49 CST" name="setup" finished-at="2025-11-22T11:18:51 CST" duration-ms="1905" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testWomenPageSearch()[pri:0, instance:devops_lab.tamut_demo.TestWomenSearch@294425a7]" started-at="2025-11-22T11:18:51 CST" name="testWomenPageSearch" finished-at="2025-11-22T11:18:57 CST" duration-ms="6433" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testWomenPageSearch -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:devops_lab.tamut_demo.TestWomenSearch@294425a7]" started-at="2025-11-22T11:18:57 CST" name="tearDown" finished-at="2025-11-22T11:18:58 CST" duration-ms="144" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:devops_lab.tamut_demo.TestWomenSearch@294425a7]" started-at="2025-11-22T11:18:58 CST" name="tearDownClass" finished-at="2025-11-22T11:18:58 CST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- devops_lab.tamut_demo.TestWomenSearch -->
+      <class name="devops_lab.tamut_demo.TestCompSciSearch">
+        <test-method is-config="true" signature="setupClass()[pri:0, instance:devops_lab.tamut_demo.TestCompSciSearch@4cc451f2]" started-at="2025-11-22T11:18:10 CST" name="setupClass" finished-at="2025-11-22T11:18:10 CST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupClass -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:devops_lab.tamut_demo.TestCompSciSearch@4cc451f2]" started-at="2025-11-22T11:18:10 CST" name="setup" finished-at="2025-11-22T11:18:12 CST" duration-ms="2039" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testComputerScienceSearch()[pri:0, instance:devops_lab.tamut_demo.TestCompSciSearch@4cc451f2]" started-at="2025-11-22T11:18:12 CST" name="testComputerScienceSearch" finished-at="2025-11-22T11:18:23 CST" duration-ms="11534" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testComputerScienceSearch -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:devops_lab.tamut_demo.TestCompSciSearch@4cc451f2]" started-at="2025-11-22T11:18:23 CST" name="tearDown" finished-at="2025-11-22T11:18:24 CST" duration-ms="132" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:devops_lab.tamut_demo.TestCompSciSearch@4cc451f2]" started-at="2025-11-22T11:18:24 CST" name="tearDownClass" finished-at="2025-11-22T11:18:24 CST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- devops_lab.tamut_demo.TestCompSciSearch -->
+      <class name="devops_lab.tamut_demo.TestVisitUsPage">
+        <test-method is-config="true" signature="setupClass()[pri:0, instance:devops_lab.tamut_demo.TestVisitUsPage@4fb61f4a]" started-at="2025-11-22T11:18:01 CST" name="setupClass" finished-at="2025-11-22T11:18:01 CST" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupClass -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:devops_lab.tamut_demo.TestVisitUsPage@4fb61f4a]" started-at="2025-11-22T11:18:01 CST" name="setup" finished-at="2025-11-22T11:18:04 CST" duration-ms="3038" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testVisitUs()[pri:0, instance:devops_lab.tamut_demo.TestVisitUsPage@4fb61f4a]" started-at="2025-11-22T11:18:04 CST" name="testVisitUs" finished-at="2025-11-22T11:18:10 CST" duration-ms="5284" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testVisitUs -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:devops_lab.tamut_demo.TestVisitUsPage@4fb61f4a]" started-at="2025-11-22T11:18:10 CST" name="tearDown" finished-at="2025-11-22T11:18:10 CST" duration-ms="125" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:devops_lab.tamut_demo.TestVisitUsPage@4fb61f4a]" started-at="2025-11-22T11:18:10 CST" name="tearDownClass" finished-at="2025-11-22T11:18:10 CST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- devops_lab.tamut_demo.TestVisitUsPage -->
+      <class name="devops_lab.tamut_demo.TestAlumniNav">
+        <test-method is-config="true" signature="setupClass()[pri:0, instance:devops_lab.tamut_demo.TestAlumniNav@67d48005]" started-at="2025-11-22T11:18:58 CST" name="setupClass" finished-at="2025-11-22T11:18:58 CST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupClass -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:devops_lab.tamut_demo.TestAlumniNav@67d48005]" started-at="2025-11-22T11:18:58 CST" name="setup" finished-at="2025-11-22T11:18:59 CST" duration-ms="1905" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testAlumniToWomenPage()[pri:0, instance:devops_lab.tamut_demo.TestAlumniNav@67d48005]" started-at="2025-11-22T11:18:59 CST" name="testAlumniToWomenPage" finished-at="2025-11-22T11:19:00 CST" duration-ms="828" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAlumniToWomenPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:devops_lab.tamut_demo.TestAlumniNav@67d48005]" started-at="2025-11-22T11:19:00 CST" name="tearDown" finished-at="2025-11-22T11:19:00 CST" duration-ms="117" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:devops_lab.tamut_demo.TestAlumniNav@67d48005]" started-at="2025-11-22T11:19:00 CST" name="tearDownClass" finished-at="2025-11-22T11:19:00 CST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- devops_lab.tamut_demo.TestAlumniNav -->
+    </test> <!-- All_Test_Cases -->
+  </suite> <!-- TAMUT_Full_E2E_Suite -->
+</testng-results>
